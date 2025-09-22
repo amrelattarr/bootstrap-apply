@@ -1,0 +1,563 @@
+    .home h1::after {
+    content: "";
+    border-right: 2px solid black;
+    font-weight: 500;
+    animation: typing 6s steps(1) infinite;
+    }
+
+    @keyframes typing {
+    0% { content: ""; }
+    1% { content: "L"; }
+    2% { content: "La"; }
+    3% { content: "Lar"; }
+    4% { content: "Larr"; }
+    5% { content: "Larry"; }
+    6% { content: "Larry "; }
+    7% { content: "Larry D"; }
+    8% { content: "Larry Da"; }
+    9% { content: "Larry Dan"; }
+    10% { content: "Larry Dani"; }
+    11% { content: "Larry Danie"; }
+    12% { content: "Larry Daniel"; }
+    13% { content: "Larry Daniels"; }
+    14% { content: "Larry Daniels"; }
+    15% { content: "Larry Daniels"; }
+    16% { content: "Larry Daniels"; }
+    17% { content: "Larry Daniels"; }
+    18% { content: "Larry Daniels"; }
+    19% { content: "Larry Daniels"; }
+    20% { content: "Larry Daniels"; }
+    21% { content: "Larry Daniels"; }
+    22% { content: "Larry Daniels"; }
+    23% { content: "Larry Daniels"; }
+    24% { content: "Larry Daniel"; }
+    25% { content: "Larry Danie"; }
+    26% { content: "Larry Dani"; }
+    27% { content: "Larry Dan"; }
+    28% { content: "Larry Da"; }
+    29% { content: "Larry D"; }
+    30% { content: "Larry "; }
+    31% { content: "Larry"; }
+    32% { content: "Larr"; }
+    33% { content: "Lar"; }
+    34% { content: "La"; }
+    35% { content: "L"; }
+    36% { content: ""; }
+    37% { content: "D"; }
+    38% { content: "De"; }
+    39% { content: "Dev"; }
+    40% { content: "Deve"; }
+    41% { content: "Devel"; }
+    42% { content: "Develo"; }
+    43% { content: "Develop"; }
+    44% { content: "Develope"; }
+    45% { content: "Developer"; }
+    46% { content: "Developer"; }
+    47% { content: "Developer"; }
+    48% { content: "Developer"; }
+    49% { content: "Developer"; }
+    50% { content: "Developer"; }
+    51% { content: "Developer"; }
+    52% { content: "Developer"; }
+    53% { content: "Developer"; }
+    54% { content: "Developer"; }
+    55% { content: "Developer"; }
+    56% { content: "Develope"; }
+    57% { content: "Develop"; }
+    58% { content: "Develo"; }
+    59% { content: "Devel"; }
+    60% { content: "Deve"; }
+    61% { content: "Dev"; }
+    62% { content: "De"; }
+    63% { content: "D"; }
+    64% { content: ""; }
+    65% { content: "D"; }
+    66% { content: "De"; }
+    67% { content: "Des"; }
+    68% { content: "Desi"; }
+    69% { content: "Desig"; }
+    70% { content: "Design"; }
+    71% { content: "Designe"; }
+    72% { content: "Designer"; }
+    73% { content: "Designer"; }
+    74% { content: "Designer"; }
+    75% { content: "Designer"; }
+    76% { content: "Designer"; }
+    77% { content: "Designer"; }
+    78% { content: "Designer"; }
+    79% { content: "Designer"; }
+    80% { content: "Designer"; }
+    81% { content: "Designer"; }
+    82% { content: "Designer"; }
+    83% { content: "Designe"; }
+    84% { content: "Design"; }
+    85% { content: "Desig"; }
+    86% { content: "Desi"; }
+    87% { content: "Des"; }
+    88% { content: "De"; }
+    89% { content: "D"; }
+    90% { content: ""; }
+    100% { content: ""; }
+    }
+
+    .counter-850::after {
+        content: "0";
+        animation: count850 1s linear forwards;
+    }
+    @keyframes count850 {
+        0% { content: "0"; }
+        1% { content: "8"; }
+        2% { content: "17"; }
+        3% { content: "25"; }
+        4% { content: "34"; }
+        5% { content: "42"; }
+        6% { content: "51"; }
+        7% { content: "59"; }
+        8% { content: "68"; }
+        9% { content: "76"; }
+        10% { content: "85"; }
+        11% { content: "93"; }
+        12% { content: "102"; }
+        13% { content: "110"; }
+        14% { content: "119"; }
+        15% { content: "127"; }
+        16% { content: "136"; }
+        17% { content: "144"; }
+        18% { content: "153"; }
+        19% { content: "161"; }
+        20% { content: "170"; }
+        21% { content: "178"; }
+        22% { content: "187"; }
+        23% { content: "195"; }
+        24% { content: "204"; }
+        25% { content: "212"; }
+        26% { content: "221"; }
+        27% { content: "229"; }
+        28% { content: "238"; }
+        29% { content: "246"; }
+        30% { content: "255"; }
+        31% { content: "263"; }
+        32% { content: "272"; }
+        33% { content: "280"; }
+        34% { content: "289"; }
+        35% { content: "297"; }
+        36% { content: "306"; }
+        37% { content: "314"; }
+        38% { content: "323"; }
+        39% { content: "331"; }
+        40% { content: "340"; }
+        41% { content: "348"; }
+        42% { content: "357"; }
+        43% { content: "365"; }
+        44% { content: "374"; }
+        45% { content: "382"; }
+        46% { content: "391"; }
+        47% { content: "399"; }
+        48% { content: "408"; }
+        49% { content: "416"; }
+        50% { content: "425"; }
+        51% { content: "433"; }
+        52% { content: "442"; }
+        53% { content: "450"; }
+        54% { content: "459"; }
+        55% { content: "467"; }
+        56% { content: "476"; }
+        57% { content: "484"; }
+        58% { content: "493"; }
+        59% { content: "501"; }
+        60% { content: "510"; }
+        61% { content: "518"; }
+        62% { content: "527"; }
+        63% { content: "535"; }
+        64% { content: "544"; }
+        65% { content: "552"; }
+        66% { content: "561"; }
+        67% { content: "569"; }
+        68% { content: "578"; }
+        69% { content: "586"; }
+        70% { content: "595"; }
+        71% { content: "603"; }
+        72% { content: "612"; }
+        73% { content: "620"; }
+        74% { content: "629"; }
+        75% { content: "637"; }
+        76% { content: "646"; }
+        77% { content: "654"; }
+        78% { content: "663"; }
+        79% { content: "671"; }
+        80% { content: "680"; }
+        81% { content: "688"; }
+        82% { content: "697"; }
+        83% { content: "705"; }
+        84% { content: "714"; }
+        85% { content: "722"; }
+        86% { content: "731"; }
+        87% { content: "739"; }
+        88% { content: "748"; }
+        89% { content: "756"; }
+        90% { content: "765"; }
+        91% { content: "773"; }
+        92% { content: "782"; }
+        93% { content: "790"; }
+        94% { content: "799"; }
+        95% { content: "807"; }
+        96% { content: "816"; }
+        97% { content: "824"; }
+        98% { content: "833"; }
+        99% { content: "841"; }
+        100% { content: "850"; }
+    }
+
+    .counter-230::after {
+        content: "0";
+        animation: count230 1s linear forwards;
+    }
+    
+    @keyframes count230 {
+        0% { content: "0"; }
+        1% { content: "2"; }
+        2% { content: "5"; }
+        3% { content: "7"; }
+        4% { content: "9"; }
+        5% { content: "11"; }
+        6% { content: "13"; }
+        7% { content: "16"; }
+        8% { content: "18"; }
+        9% { content: "20"; }
+        10% { content: "23"; }
+        11% { content: "25"; }
+        12% { content: "27"; }
+        13% { content: "29"; }
+        14% { content: "32"; }
+        15% { content: "34"; }
+        16% { content: "36"; }
+        17% { content: "39"; }
+        18% { content: "41"; }
+        19% { content: "43"; }
+        20% { content: "46"; }
+        21% { content: "48"; }
+        22% { content: "50"; }
+        23% { content: "52"; }
+        24% { content: "55"; }
+        25% { content: "57"; }
+        26% { content: "59"; }
+        27% { content: "62"; }
+        28% { content: "64"; }
+        29% { content: "66"; }
+        30% { content: "69"; }
+        31% { content: "71"; }
+        32% { content: "73"; }
+        33% { content: "75"; }
+        34% { content: "78"; }
+        35% { content: "80"; }
+        36% { content: "82"; }
+        37% { content: "85"; }
+        38% { content: "87"; }
+        39% { content: "89"; }
+        40% { content: "92"; }
+        41% { content: "94"; }
+        42% { content: "96"; }
+        43% { content: "98"; }
+        44% { content: "101"; }
+        45% { content: "103"; }
+        46% { content: "105"; }
+        47% { content: "108"; }
+        48% { content: "110"; }
+        49% { content: "112"; }
+        50% { content: "115"; }
+        51% { content: "117"; }
+        52% { content: "119"; }
+        53% { content: "121"; }
+        54% { content: "124"; }
+        55% { content: "126"; }
+        56% { content: "128"; }
+        57% { content: "131"; }
+        58% { content: "133"; }
+        59% { content: "135"; }
+        60% { content: "138"; }
+        61% { content: "140"; }
+        62% { content: "142"; }
+        63% { content: "144"; }
+        64% { content: "147"; }
+        65% { content: "149"; }
+        66% { content: "151"; }
+        67% { content: "154"; }
+        68% { content: "156"; }
+        69% { content: "158"; }
+        70% { content: "161"; }
+        71% { content: "163"; }
+        72% { content: "165"; }
+        73% { content: "167"; }
+        74% { content: "170"; }
+        75% { content: "172"; }
+        76% { content: "174"; }
+        77% { content: "177"; }
+        78% { content: "179"; }
+        79% { content: "181"; }
+        80% { content: "184"; }
+        81% { content: "186"; }
+        82% { content: "188"; }
+        83% { content: "190"; }
+        84% { content: "193"; }
+        85% { content: "195"; }
+        86% { content: "197"; }
+        87% { content: "200"; }
+        88% { content: "202"; }
+        89% { content: "204"; }
+        90% { content: "207"; }
+        91% { content: "209"; }
+        92% { content: "211"; }
+        93% { content: "213"; }
+        94% { content: "216"; }
+        95% { content: "218"; }
+        96% { content: "220"; }
+        97% { content: "223"; }
+        98% { content: "225"; }
+        99% { content: "227"; }
+        100% { content: "230"; }
+    }
+
+    .counter-9450::after {
+        content: "0";
+        animation: count9450 1s linear forwards;
+    }
+    
+    @keyframes count9450 {
+        0% { content: "0"; }
+        1% { content: "95"; }
+        2% { content: "189"; }
+        3% { content: "284"; }
+        4% { content: "378"; }
+        5% { content: "473"; }
+        6% { content: "567"; }
+        7% { content: "662"; }
+        8% { content: "756"; }
+        9% { content: "851"; }
+        10% { content: "945"; }
+        11% { content: "1040"; }
+        12% { content: "1134"; }
+        13% { content: "1229"; }
+        14% { content: "1323"; }
+        15% { content: "1418"; }
+        16% { content: "1512"; }
+        17% { content: "1607"; }
+        18% { content: "1701"; }
+        19% { content: "1796"; }
+        20% { content: "1890"; }
+        21% { content: "1985"; }
+        22% { content: "2080"; }
+        23% { content: "2174"; }
+        24% { content: "2269"; }
+        25% { content: "2363"; }
+        26% { content: "2458"; }
+        27% { content: "2552"; }
+        28% { content: "2647"; }
+        29% { content: "2741"; }
+        30% { content: "2835"; }
+        31% { content: "2930"; }
+        32% { content: "3024"; }
+        33% { content: "3119"; }
+        34% { content: "3213"; }
+        35% { content: "3308"; }
+        36% { content: "3402"; }
+        37% { content: "3497"; }
+        38% { content: "3591"; }
+        39% { content: "3686"; }
+        40% { content: "3780"; }
+        41% { content: "3875"; }
+        42% { content: "3970"; }
+        43% { content: "4064"; }
+        44% { content: "4159"; }
+        45% { content: "4253"; }
+        46% { content: "4348"; }
+        47% { content: "4442"; }
+        48% { content: "4537"; }
+        49% { content: "4631"; }
+        50% { content: "4725"; }
+        51% { content: "4820"; }
+        52% { content: "4914"; }
+        53% { content: "5009"; }
+        54% { content: "5103"; }
+        55% { content: "5198"; }
+        56% { content: "5292"; }
+        57% { content: "5387"; }
+        58% { content: "5481"; }
+        59% { content: "5576"; }
+        60% { content: "5670"; }
+        61% { content: "5765"; }
+        62% { content: "5860"; }
+        63% { content: "5954"; }
+        64% { content: "6049"; }
+        65% { content: "6143"; }
+        66% { content: "6238"; }
+        67% { content: "6332"; }
+        68% { content: "6427"; }
+        69% { content: "6521"; }
+        70% { content: "6615"; }
+        71% { content: "6710"; }
+        72% { content: "6804"; }
+        73% { content: "6899"; }
+        74% { content: "6993"; }
+        75% { content: "7088"; }
+        76% { content: "7182"; }
+        77% { content: "7277"; }
+        78% { content: "7371"; }
+        79% { content: "7466"; }
+        80% { content: "7560"; }
+        81% { content: "7655"; }
+        82% { content: "7750"; }
+        83% { content: "7844"; }
+        84% { content: "7939"; }
+        85% { content: "8033"; }
+        86% { content: "8128"; }
+        87% { content: "8222"; }
+        88% { content: "8317"; }
+        89% { content: "8411"; }
+        90% { content: "8505"; }
+        91% { content: "8600"; }
+        92% { content: "8695"; }
+        93% { content: "8789"; }
+        94% { content: "8884"; }
+        95% { content: "8978"; }
+        96% { content: "9073"; }
+        97% { content: "9167"; }
+        98% { content: "9262"; }
+        99% { content: "9356"; }
+        100% { content: "9450"; }
+    }
+
+    .counter-780::after {
+        content: "0";
+        animation: count780 1s linear forwards;
+    }
+    
+    @keyframes count780 {
+        0% { content: "0"; }
+        1% { content: "7"; }
+        2% { content: "15"; }
+        3% { content: "23"; }
+        4% { content: "31"; }
+        5% { content: "39"; }
+        6% { content: "47"; }
+        7% { content: "55"; }
+        8% { content: "62"; }
+        9% { content: "70"; }
+        10% { content: "78"; }
+        11% { content: "86"; }
+        12% { content: "94"; }
+        13% { content: "101"; }
+        14% { content: "109"; }
+        15% { content: "117"; }
+        16% { content: "125"; }
+        17% { content: "133"; }
+        18% { content: "141"; }
+        19% { content: "148"; }
+        20% { content: "156"; }
+        21% { content: "164"; }
+        22% { content: "172"; }
+        23% { content: "180"; }
+        24% { content: "188"; }
+        25% { content: "195"; }
+        26% { content: "203"; }
+        27% { content: "211"; }
+        28% { content: "219"; }
+        29% { content: "227"; }
+        30% { content: "234"; }
+        31% { content: "242"; }
+        32% { content: "250"; }
+        33% { content: "258"; }
+        34% { content: "266"; }
+        35% { content: "273"; }
+        36% { content: "281"; }
+        37% { content: "289"; }
+        38% { content: "297"; }
+        39% { content: "305"; }
+        40% { content: "312"; }
+        41% { content: "320"; }
+        42% { content: "328"; }
+        43% { content: "336"; }
+        44% { content: "344"; }
+        45% { content: "352"; }
+        46% { content: "359"; }
+        47% { content: "367"; }
+        48% { content: "375"; }
+        49% { content: "383"; }
+        50% { content: "390"; }
+        51% { content: "398"; }
+        52% { content: "406"; }
+        53% { content: "414"; }
+        54% { content: "422"; }
+        55% { content: "429"; }
+        56% { content: "437"; }
+        57% { content: "445"; }
+        58% { content: "453"; }
+        59% { content: "461"; }
+        60% { content: "468"; }
+        61% { content: "476"; }
+        62% { content: "484"; }
+        63% { content: "492"; }
+        64% { content: "500"; }
+        65% { content: "507"; }
+        66% { content: "515"; }
+        67% { content: "523"; }
+        68% { content: "531"; }
+        69% { content: "539"; }
+        70% { content: "546"; }
+        71% { content: "554"; }
+        72% { content: "562"; }
+        73% { content: "570"; }
+        74% { content: "578"; }
+        75% { content: "585"; }
+        76% { content: "593"; }
+        77% { content: "601"; }
+        78% { content: "609"; }
+        79% { content: "617"; }
+        80% { content: "624"; }
+        81% { content: "632"; }
+        82% { content: "640"; }
+        83% { content: "648"; }
+        84% { content: "656"; }
+        85% { content: "663"; }
+        86% { content: "671"; }
+        87% { content: "679"; }
+        88% { content: "687"; }
+        89% { content: "695"; }
+        90% { content: "702"; }
+        91% { content: "710"; }
+        92% { content: "718"; }
+        93% { content: "726"; }
+        94% { content: "734"; }
+        95% { content: "741"; }
+        96% { content: "749"; }
+        97% { content: "757"; }
+        98% { content: "765"; }
+        99% { content: "773"; }
+        100% { content: "780"; }
+    }
+
+    
+@keyframes colorFade {
+    0% {
+    background: #000;
+    }
+    50% {
+    background: #888;
+    }
+    100% {
+    background: #fff;
+    }
+}
+
+@keyframes colorFade1 {
+    0% {
+    background: #fff;
+    }
+    50% {
+    background: #888;
+    }
+    100% {
+    background: #000;
+    }
+}
+    
+    
